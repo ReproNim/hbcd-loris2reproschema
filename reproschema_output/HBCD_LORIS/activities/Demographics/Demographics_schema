@@ -14,8 +14,9 @@
     "order": [
       "items/sed_bm_demo_Date_taken",
       "items/sed_bm_demo_Candidate_Age",
-      "items/sed_bm_demo_gestational_age",
       "items/sed_bm_demo_Window_Difference",
+      "items/sed_bm_demo_gestational_age",
+      "items/sed_bm_demo_adjusted_age",
       "items/sed_bm_demo_Examiner",
       "items/sed_bm_demo_lang",
       "items/sed_bm_demo_dtt",
@@ -159,6 +160,7 @@
       "items/sed_bm_demo_roster_023_i_03",
       "items/sed_bm_demo_roster_023_i_03_i_01",
       "items/sed_bm_demo_roster_023_i_04",
+      "items/sed_bm_demo_roster_023_i_05",
       "items/sed_bm_demo_herit_001",
       "items/sed_bm_demo_herit_001_i_01",
       "items/sed_bm_demo_herit_001_i_02",
@@ -537,14 +539,20 @@
         "isVis": true
       },
       {
+        "variableName": "sed_bm_demo_Window_Difference",
+        "isAbout": "items/sed_bm_demo_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
         "variableName": "sed_bm_demo_gestational_age",
         "isAbout": "items/sed_bm_demo_gestational_age",
         "valueRequired": false,
         "isVis": true
       },
       {
-        "variableName": "sed_bm_demo_Window_Difference",
-        "isAbout": "items/sed_bm_demo_Window_Difference",
+        "variableName": "sed_bm_demo_adjusted_age",
+        "isAbout": "items/sed_bm_demo_adjusted_age",
         "valueRequired": false,
         "isVis": true
       },
@@ -636,37 +644,37 @@
         "variableName": "sed_bm_demo_instr_011",
         "isAbout": "items/sed_bm_demo_instr_011",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5'"
+        "isVis": "event-name == 'v01_arm_1' OR (event-name == 'v02_arm_1' AND recruitment_period == '2')"
       },
       {
         "variableName": "sed_bm_demo_roster_001_i_00",
         "isAbout": "items/sed_bm_demo_roster_001_i_00",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5'"
+        "isVis": "event-name == 'v01_arm_1' OR (event-name == 'v02_arm_1' AND recruitment_period == '2')"
       },
       {
         "variableName": "sed_bm_demo_roster_001",
         "isAbout": "items/sed_bm_demo_roster_001",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_roster_001_i_dk == '' AND (sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5' )"
+        "isVis": "sed_bm_demo_roster_001_i_dk == ''"
       },
       {
         "variableName": "sed_bm_demo_roster_001_i_dk",
         "isAbout": "items/sed_bm_demo_roster_001_i_dk",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_roster_001 == '' AND (sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5' )"
+        "isVis": "sed_bm_demo_roster_001 == ''"
       },
       {
         "variableName": "sed_bm_demo_roster_002",
         "isAbout": "items/sed_bm_demo_roster_002",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_roster_002_i_dk == '' AND (sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5' )"
+        "isVis": "sed_bm_demo_roster_002_i_dk == ''"
       },
       {
         "variableName": "sed_bm_demo_roster_002_i_dk",
         "isAbout": "items/sed_bm_demo_roster_002_i_dk",
         "valueRequired": false,
-        "isVis": "sed_bm_demo_roster_002 == '' AND (sed_bm_demo_residence_001 == '1' OR sed_bm_demo_residence_001 == '2' OR sed_bm_demo_residence_001 == '5' )"
+        "isVis": "sed_bm_demo_roster_002 == ''"
       },
       {
         "variableName": "sed_bm_demo_roster_003",
@@ -1407,6 +1415,12 @@
         "isVis": "sed_bm_demo_roster_003 == 20"
       },
       {
+        "variableName": "sed_bm_demo_roster_023_i_05",
+        "isAbout": "items/sed_bm_demo_roster_023_i_05",
+        "valueRequired": false,
+        "isVis": "event-name == 'v08_arm_1'"
+      },
+      {
         "variableName": "sed_bm_demo_herit_001",
         "isAbout": "items/sed_bm_demo_herit_001",
         "valueRequired": false,
@@ -1512,49 +1526,49 @@
         "variableName": "sed_bm_demo_disab_instr01",
         "isAbout": "items/sed_bm_demo_disab_instr01",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_001",
         "isAbout": "items/sed_bm_demo_disab_001",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_002",
         "isAbout": "items/sed_bm_demo_disab_002",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_003",
         "isAbout": "items/sed_bm_demo_disab_003",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_004",
         "isAbout": "items/sed_bm_demo_disab_004",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_005",
         "isAbout": "items/sed_bm_demo_disab_005",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_disab_006",
         "isAbout": "items/sed_bm_demo_disab_006",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_edu_001",
         "isAbout": "items/sed_bm_demo_edu_001",
         "valueRequired": false,
-        "isVis": "(event-name == 'v01_arm_1') OR (screening_arm_1recruitment_period == '2' AND event-name == 'v02_arm_1') OR (event-name == 'v02_arm_1' AND v02_arm_1admin_caregiver_001 == '1') OR (v03_arm_1admin_caregiver_001 == '1' AND event-name == 'v03_arm_1') OR event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "(event-name == 'v01_arm_1') OR (screening_arm_1recruitment_period == '2' AND event-name == 'v02_arm_1') OR (event-name == 'v02_arm_1' AND v02_arm_1admin_caregiver_001 == '1') OR (v03_arm_1admin_caregiver_001 == '1' AND event-name == 'v03_arm_1') OR event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_mil_001",
@@ -3564,7 +3578,7 @@
         "variableName": "sed_bm_demo_transp_001",
         "isAbout": "items/sed_bm_demo_transp_001",
         "valueRequired": false,
-        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1'"
+        "isVis": "event-name == 'v04_arm_1' OR event-name == 'v06_arm_1' OR event-name == 'v08_arm_1' OR event-name == 'v10_arm_1'"
       },
       {
         "variableName": "sed_bm_demo_Validity",
