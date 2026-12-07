@@ -6,7 +6,7 @@
     "en": "mri_ra_chkl_data_scn_005_32"
   },
   "question": {
-    "en": "Sequence32 Interrupted?"
+    "en": "Sequence32 Time Interrupted?"
   },
   "ui": {
     "inputType": "text"
