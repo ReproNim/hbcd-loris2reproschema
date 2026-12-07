@@ -6,7 +6,7 @@
     "en": "mri_ra_chkl_data_scn_011_40"
   },
   "question": {
-    "en": "Image Acquired Checkbox"
+    "en": ""
   },
   "ui": {
     "inputType": "checkbox"
@@ -76,7 +76,7 @@
     {
       "source": "loris",
       "column": "description_status",
-      "value": "Modified"
+      "value": "Empty"
     }
   ]
 }
