@@ -1,0 +1,111 @@
+{
+  "@context": "https://raw.githubusercontent.com/ReproNim/reproschema/main/releases/1.0.0/reproschema",
+  "category": "reproschema:Activity",
+  "id": "EOWPVT_Expressive_One_Word_Picture_Vocabulary_Test_schema",
+  "prefLabel": {
+    "en": "EOWPVT - Expressive One Word Picture Vocabulary Test"
+  },
+  "description": {
+    "en": "Questions related to EOWPVT - Expressive One Word Picture Vocabulary Test"
+  },
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "ui": {
+    "order": [
+      "items/ncl_ch_eowpvt_Date_taken",
+      "items/ncl_ch_eowpvt_Candidate_Age",
+      "items/ncl_ch_eowpvt_Window_Difference",
+      "items/ncl_ch_eowpvt_gestational_age",
+      "items/ncl_ch_eowpvt_adjusted_age",
+      "items/ncl_ch_eowpvt_Examiner",
+      "items/ncl_ch_eowpvt_timestamp_start",
+      "items/ncl_ch_eowpvt_timestamp_stop",
+      "items/ncl_ch_eowpvt_Duration",
+      "items/ncl_ch_eowpvt_lang",
+      "items/ncl_ch_eowpvt_Validity",
+      "items/ncl_ch_eowpvt_Administration",
+      "items/ncl_ch_eowpvt_Informant"
+    ],
+    "addProperties": [
+      {
+        "variableName": "ncl_ch_eowpvt_Date_taken",
+        "isAbout": "items/ncl_ch_eowpvt_Date_taken",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Candidate_Age",
+        "isAbout": "items/ncl_ch_eowpvt_Candidate_Age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Window_Difference",
+        "isAbout": "items/ncl_ch_eowpvt_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_gestational_age",
+        "isAbout": "items/ncl_ch_eowpvt_gestational_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_adjusted_age",
+        "isAbout": "items/ncl_ch_eowpvt_adjusted_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Examiner",
+        "isAbout": "items/ncl_ch_eowpvt_Examiner",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_timestamp_start",
+        "isAbout": "items/ncl_ch_eowpvt_timestamp_start",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_timestamp_stop",
+        "isAbout": "items/ncl_ch_eowpvt_timestamp_stop",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Duration",
+        "isAbout": "items/ncl_ch_eowpvt_Duration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_lang",
+        "isAbout": "items/ncl_ch_eowpvt_lang",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Validity",
+        "isAbout": "items/ncl_ch_eowpvt_Validity",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Administration",
+        "isAbout": "items/ncl_ch_eowpvt_Administration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "ncl_ch_eowpvt_Informant",
+        "isAbout": "items/ncl_ch_eowpvt_Informant",
+        "valueRequired": false,
+        "isVis": true
+      }
+    ],
+    "shuffle": false
+  }
+}
