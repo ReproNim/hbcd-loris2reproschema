@@ -6,7 +6,7 @@
     "en": "mri_ra_chkl_data_scn_005_23"
   },
   "question": {
-    "en": "Sequence23 Interrupted?"
+    "en": "Sequence23 Time Interrupted?"
   },
   "ui": {
     "inputType": "text"
