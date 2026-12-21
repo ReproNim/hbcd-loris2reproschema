@@ -1,0 +1,118 @@
+{
+  "@context": "https://raw.githubusercontent.com/ReproNim/reproschema/main/releases/1.0.0/reproschema",
+  "category": "reproschema:Activity",
+  "id": "Geocoding_Address_History_Form_Enroll_Now_schema",
+  "prefLabel": {
+    "en": "Geocoding - Address History Form - Enroll Now"
+  },
+  "description": {
+    "en": "Questions related to Geocoding - Address History Form - Enroll Now"
+  },
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "ui": {
+    "order": [
+      "items/sed_bm_address_Date_taken",
+      "items/sed_bm_address_Candidate_Age",
+      "items/sed_bm_address_Window_Difference",
+      "items/sed_bm_address_gestational_age",
+      "items/sed_bm_address_adjusted_age",
+      "items/sed_bm_address_Examiner",
+      "items/sed_bm_address_timestamp_start",
+      "items/sed_bm_address_timestamp_stop",
+      "items/sed_bm_address_Duration",
+      "items/sed_bm_address_lang",
+      "items/sed_bm_address_geocoding_address_history_enroll",
+      "items/sed_bm_address_Validity",
+      "items/sed_bm_address_Administration",
+      "items/sed_bm_address_Informant"
+    ],
+    "addProperties": [
+      {
+        "variableName": "sed_bm_address_Date_taken",
+        "isAbout": "items/sed_bm_address_Date_taken",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Candidate_Age",
+        "isAbout": "items/sed_bm_address_Candidate_Age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Window_Difference",
+        "isAbout": "items/sed_bm_address_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_gestational_age",
+        "isAbout": "items/sed_bm_address_gestational_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_adjusted_age",
+        "isAbout": "items/sed_bm_address_adjusted_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Examiner",
+        "isAbout": "items/sed_bm_address_Examiner",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_timestamp_start",
+        "isAbout": "items/sed_bm_address_timestamp_start",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_timestamp_stop",
+        "isAbout": "items/sed_bm_address_timestamp_stop",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Duration",
+        "isAbout": "items/sed_bm_address_Duration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_lang",
+        "isAbout": "items/sed_bm_address_lang",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_geocoding_address_history_enroll",
+        "isAbout": "items/sed_bm_address_geocoding_address_history_enroll",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Validity",
+        "isAbout": "items/sed_bm_address_Validity",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Administration",
+        "isAbout": "items/sed_bm_address_Administration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_bm_address_Informant",
+        "isAbout": "items/sed_bm_address_Informant",
+        "valueRequired": false,
+        "isVis": true
+      }
+    ],
+    "shuffle": false
+  }
+}
