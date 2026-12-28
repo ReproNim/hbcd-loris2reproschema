@@ -1,0 +1,143 @@
+{
+  "@context": "https://raw.githubusercontent.com/ReproNim/reproschema/main/releases/1.0.0/reproschema",
+  "category": "reproschema:Item",
+  "id": "bio_ch_tooth_collection_cavity_R",
+  "prefLabel": {
+    "en": "bio_ch_tooth_collection_cavity_R"
+  },
+  "question": {
+    "en": "Examine the tooth for cavities. Is there a visible cavity in the tooth?"
+  },
+  "ui": {
+    "inputType": "select"
+  },
+  "responseOptions": {
+    "valueType": [
+      "xsd:string"
+    ],
+    "choices": [
+      {
+        "name": {
+          "en": "yes"
+        },
+        "value": "Yes"
+      },
+      {
+        "name": {
+          "en": "obvious"
+        },
+        "value": "Obvious hole or loss of tooth structure"
+      },
+      {
+        "name": {
+          "en": "dark"
+        },
+        "value": "Dark cavitated area that you can clearly see"
+      },
+      {
+        "name": {
+          "en": "no"
+        },
+        "value": "No"
+      },
+      {
+        "name": {
+          "en": "intact_enamel"
+        },
+        "value": "Intact enamel"
+      },
+      {
+        "name": {
+          "en": "staining"
+        },
+        "value": "Brown or black staining without a visible hole"
+      },
+      {
+        "name": {
+          "en": "chalky"
+        },
+        "value": "Chalky white spots only"
+      },
+      {
+        "name": {
+          "en": "cannot_determine"
+        },
+        "value": "Cannot determine"
+      },
+      {
+        "name": {
+          "en": "fractured"
+        },
+        "value": "Tooth fractured at the area of interest"
+      },
+      {
+        "name": {
+          "en": "tooth_damaged"
+        },
+        "value": "Tooth too damaged to evaluate"
+      }
+    ]
+  },
+  "additionalNotesObj": [
+    {
+      "source": "loris",
+      "column": "source_field",
+      "value": "cavity_R"
+    },
+    {
+      "source": "loris",
+      "column": "source_from",
+      "value": "bio_ch_tooth_collection"
+    },
+    {
+      "source": "loris",
+      "column": "source_respondent",
+      "value": "Child"
+    },
+    {
+      "source": "loris",
+      "column": "study",
+      "value": "Core"
+    },
+    {
+      "source": "loris",
+      "column": "data_type",
+      "value": "String"
+    },
+    {
+      "source": "loris",
+      "column": "data_scope",
+      "value": "Session"
+    },
+    {
+      "source": "loris",
+      "column": "field_category",
+      "value": "Item"
+    },
+    {
+      "source": "loris",
+      "column": "field_class",
+      "value": "Nominal"
+    },
+    {
+      "source": "loris",
+      "column": "coding_format",
+      "value": "PHP"
+    },
+    {
+      "source": "loris",
+      "column": "collection_platform",
+      "value": "LORIS"
+    },
+    {
+      "source": "loris",
+      "column": "collection_required",
+      "value": "Optional"
+    },
+    {
+      "source": "loris",
+      "column": "description_status",
+      "value": "Unchanged"
+    }
+  ]
+}

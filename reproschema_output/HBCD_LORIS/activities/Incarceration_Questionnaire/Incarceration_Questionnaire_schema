@@ -14,8 +14,9 @@
     "order": [
       "items/sed_cg_incarc_Date_taken",
       "items/sed_cg_incarc_Candidate_Age",
-      "items/sed_cg_incarc_gestational_age",
       "items/sed_cg_incarc_Window_Difference",
+      "items/sed_cg_incarc_gestational_age",
+      "items/sed_cg_incarc_adjusted_age",
       "items/sed_cg_incarc_Examiner",
       "items/sed_cg_incarc_lang",
       "items/sed_cg_incarc_dtt",
@@ -255,7 +256,161 @@
       "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_06_i_01_i_dk",
       "items/sed_cg_incarc_Validity",
       "items/sed_cg_incarc_Administration",
-      "items/sed_cg_incarc_Informant"
+      "items/sed_cg_incarc_Informant",
+      "items/sed_cg_incarc_post_003",
+      "items/sed_cg_incarc_bm_i_post_001_i_05",
+      "items/sed_cg_incarc_bm_i_post_001_i_06_i_00",
+      "items/sed_cg_incarc_bm_i_post_001_i_06",
+      "items/sed_cg_incarc_bm_i_post_001_i_06_dk",
+      "items/sed_cg_incarc_bm_i_post_001_i_07_i_00",
+      "items/sed_cg_incarc_bm_i_post_001_i_07_i_01",
+      "items/sed_cg_incarc_bm_i_post_001_i_07_i_02",
+      "items/sed_cg_incarc_bm_i_post_001_i_07_i_dk",
+      "items/sed_cg_incarc_bm_i_post_002_i_05",
+      "items/sed_cg_incarc_bm_i_post_002_i_07_i_00",
+      "items/sed_cg_incarc_bm_i_post_002_i_07",
+      "items/sed_cg_incarc_bm_i_post_002_i_07_i_dk",
+      "items/sed_cg_incarc_bm_i_post_002_i_08_i_00",
+      "items/sed_cg_incarc_bm_i_post_002_i_08_i_01",
+      "items/sed_cg_incarc_bm_i_post_002_i_08_i_02",
+      "items/sed_cg_incarc_bm_i_post_002_i_08_i_dk",
+      "items/sed_cg_incarc_bm_i_post_002_i_09",
+      "items/sed_cg_incarc_fath_i_post_001_i_05",
+      "items/sed_cg_incarc_fath_i_post_001_i_06_i_00",
+      "items/sed_cg_incarc_fath_i_post_001_i_06",
+      "items/sed_cg_incarc_fath_i_post_001_i_06_dk",
+      "items/sed_cg_incarc_fath_i_post_001_i_07_i_00",
+      "items/sed_cg_incarc_fath_i_post_001_i_07_i_01",
+      "items/sed_cg_incarc_fath_i_post_001_i_07_i_02",
+      "items/sed_cg_incarc_fath_i_post_001_i_07_i_dk",
+      "items/sed_cg_incarc_fath_i_post_002_i_05",
+      "items/sed_cg_incarc_fath_i_post_002_i_07_i_00",
+      "items/sed_cg_incarc_fath_i_post_002_i_07",
+      "items/sed_cg_incarc_fath_i_post_002_i_07_i_dk",
+      "items/sed_cg_incarc_fath_i_post_002_i_08_i_00",
+      "items/sed_cg_incarc_fath_i_post_002_i_08_i_01",
+      "items/sed_cg_incarc_fath_i_post_002_i_08_i_02",
+      "items/sed_cg_incarc_fath_i_post_002_i_08_i_dk",
+      "items/sed_cg_incarc_fath_i_post_002_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_09",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06_dk",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_05",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_00",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_01",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_02",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_dk",
+      "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_09"
     ],
     "addProperties": [
       {
@@ -271,14 +426,20 @@
         "isVis": true
       },
       {
+        "variableName": "sed_cg_incarc_Window_Difference",
+        "isAbout": "items/sed_cg_incarc_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
         "variableName": "sed_cg_incarc_gestational_age",
         "isAbout": "items/sed_cg_incarc_gestational_age",
         "valueRequired": false,
         "isVis": true
       },
       {
-        "variableName": "sed_cg_incarc_Window_Difference",
-        "isAbout": "items/sed_cg_incarc_Window_Difference",
+        "variableName": "sed_cg_incarc_adjusted_age",
+        "isAbout": "items/sed_cg_incarc_adjusted_age",
         "valueRequired": false,
         "isVis": true
       },
@@ -334,13 +495,13 @@
         "variableName": "sed_cg_incarc_bm_i_during_001",
         "isAbout": "items/sed_cg_incarc_bm_i_during_001",
         "valueRequired": false,
-        "isVis": true
+        "isVis": "event-name !== 'v09_arm_1' AND event-name !== 'v10_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_bm_i_during_002_i_00",
         "isAbout": "items/sed_cg_incarc_bm_i_during_002_i_00",
         "valueRequired": false,
-        "isVis": "sed_cg_incarc_bm_i_during_001 == '1'"
+        "isVis": "sed_cg_incarc_bm_i_during_001 == '1' AND event-name !== 'v09_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_bm_i_during_002_i_01",
@@ -358,7 +519,7 @@
         "variableName": "sed_cg_incarc_bm_i_during_003",
         "isAbout": "items/sed_cg_incarc_bm_i_during_003",
         "valueRequired": false,
-        "isVis": "sed_cg_incarc_bm_i_during_001 == '1'"
+        "isVis": "sed_cg_incarc_bm_i_during_001 == '1' AND event-name !== 'v09_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_bm_i_during_004",
@@ -370,7 +531,7 @@
         "variableName": "sed_cg_incarc_bm_i_during_005",
         "isAbout": "items/sed_cg_incarc_bm_i_during_005",
         "valueRequired": false,
-        "isVis": true
+        "isVis": "event-name !== 'v09_arm_1' AND event-name !== 'v10_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_bm_i_during_005_i_01_i_00",
@@ -418,7 +579,7 @@
         "variableName": "sed_cg_incarc_fath_i_during_001",
         "isAbout": "items/sed_cg_incarc_fath_i_during_001",
         "valueRequired": false,
-        "isVis": true
+        "isVis": "event-name !== 'v09_arm_1' AND event-name !== 'v10_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_fath_i_during_002_i_00",
@@ -454,7 +615,7 @@
         "variableName": "sed_cg_incarc_fath_i_during_005",
         "isAbout": "items/sed_cg_incarc_fath_i_during_005",
         "valueRequired": false,
-        "isVis": true
+        "isVis": "event-name !== 'v09_arm_1' AND event-name !== 'v10_arm_1'"
       },
       {
         "variableName": "sed_cg_incarc_fath_i_during_005_i_01_i_00",
@@ -1719,6 +1880,930 @@
       {
         "variableName": "sed_cg_incarc_Informant",
         "isAbout": "items/sed_cg_incarc_Informant",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_post_003",
+        "isAbout": "items/sed_cg_incarc_post_003",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_05",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_06",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_001_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_001_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_05",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_07",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_bm_i_post_002_i_09",
+        "isAbout": "items/sed_cg_incarc_bm_i_post_002_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_05",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_06",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_001_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_001_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_05",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_07",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_fath_i_post_002_i_09",
+        "isAbout": "items/sed_cg_incarc_fath_i_post_002_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_001_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_002_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_002_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_003_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_004_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_004_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_005_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_006_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_006_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_007_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_008_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_008_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_009_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_010_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_010_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_011_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_012_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_012_i_09",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_06_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_06",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_06_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_06_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_arrest_013_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_05",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_05",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_07",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_07_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_00",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_00",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_01",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_01",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_02",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_02",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_dk",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_08_i_dk",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "sed_cg_incarc_oth_i_post_i_incarc_014_i_09",
+        "isAbout": "items/sed_cg_incarc_oth_i_post_i_incarc_014_i_09",
         "valueRequired": false,
         "isVis": true
       }

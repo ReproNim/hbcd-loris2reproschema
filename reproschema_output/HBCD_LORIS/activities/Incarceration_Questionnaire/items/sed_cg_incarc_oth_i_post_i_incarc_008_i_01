@@ -99,7 +99,7 @@
     {
       "source": "loris",
       "column": "collection_required",
-      "value": "Optional"
+      "value": "Required"
     },
     {
       "source": "loris",

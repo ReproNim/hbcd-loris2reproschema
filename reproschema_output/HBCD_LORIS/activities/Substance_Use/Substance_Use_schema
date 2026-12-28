@@ -14,8 +14,9 @@
     "order": [
       "items/pex_bm_subst_Date_taken",
       "items/pex_bm_subst_Candidate_Age",
-      "items/pex_bm_subst_gestational_age",
       "items/pex_bm_subst_Window_Difference",
+      "items/pex_bm_subst_gestational_age",
+      "items/pex_bm_subst_adjusted_age",
       "items/pex_bm_subst_Examiner",
       "items/pex_bm_subst_lang",
       "items/pex_bm_subst_dtt",
@@ -227,14 +228,20 @@
         "isVis": true
       },
       {
+        "variableName": "pex_bm_subst_Window_Difference",
+        "isAbout": "items/pex_bm_subst_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
         "variableName": "pex_bm_subst_gestational_age",
         "isAbout": "items/pex_bm_subst_gestational_age",
         "valueRequired": false,
         "isVis": true
       },
       {
-        "variableName": "pex_bm_subst_Window_Difference",
-        "isAbout": "items/pex_bm_subst_Window_Difference",
+        "variableName": "pex_bm_subst_adjusted_age",
+        "isAbout": "items/pex_bm_subst_adjusted_age",
         "valueRequired": false,
         "isVis": true
       },
@@ -320,7 +327,7 @@
         "variableName": "pex_bm_subst_opioid_001",
         "isAbout": "items/pex_bm_subst_opioid_001",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1' OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
       },
       {
         "variableName": "pex_bm_subst_opioid_002",
@@ -380,7 +387,7 @@
         "variableName": "pex_bm_subst_opioid_003",
         "isAbout": "items/pex_bm_subst_opioid_003",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1' OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
       },
       {
         "variableName": "pex_bm_subst_opioid_004",
@@ -440,7 +447,7 @@
         "variableName": "pex_bm_subst_opioid_005",
         "isAbout": "items/pex_bm_subst_opioid_005",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1' OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_006 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_007 == '1'   OR v01_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_008 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_009 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_006 == '1'  OR  v01_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v02_arm_1pex_bm_assistv1_during_i_use_007 == '1'   OR  v01_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_008 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_009 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_006 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_007 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_008 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_009 == '1'"
       },
       {
         "variableName": "pex_bm_subst_opioid_006",
@@ -500,7 +507,7 @@
         "variableName": "pex_bm_subst_cannabis_001",
         "isAbout": "items/pex_bm_subst_cannabis_001",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
       },
       {
         "variableName": "pex_bm_subst_cannabis_002",
@@ -596,7 +603,7 @@
         "variableName": "pex_bm_subst_cannabis_003",
         "isAbout": "items/pex_bm_subst_cannabis_003",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
       },
       {
         "variableName": "pex_bm_subst_cannabis_004",
@@ -692,7 +699,7 @@
         "variableName": "pex_bm_subst_cannabis_005",
         "isAbout": "items/pex_bm_subst_cannabis_005",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_003 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_003 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_003 == '1'"
       },
       {
         "variableName": "pex_bm_subst_cannabis_006",
@@ -788,7 +795,7 @@
         "variableName": "pex_bm_subst_tobacco_001",
         "isAbout": "items/pex_bm_subst_tobacco_001",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
       },
       {
         "variableName": "pex_bm_subst_tobacco_002",
@@ -884,7 +891,7 @@
         "variableName": "pex_bm_subst_tobacco_003",
         "isAbout": "items/pex_bm_subst_tobacco_003",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
       },
       {
         "variableName": "pex_bm_subst_tobacco_004",
@@ -980,7 +987,7 @@
         "variableName": "pex_bm_subst_tobacco_005",
         "isAbout": "items/pex_bm_subst_tobacco_005",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_001 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_001 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_001 == '1'"
       },
       {
         "variableName": "pex_bm_subst_tobacco_006",
@@ -1076,7 +1083,7 @@
         "variableName": "pex_bm_subst_alcohol_001",
         "isAbout": "items/pex_bm_subst_alcohol_001",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
       },
       {
         "variableName": "pex_bm_subst_alcohol_002",
@@ -1124,7 +1131,7 @@
         "variableName": "pex_bm_subst_alcohol_003",
         "isAbout": "items/pex_bm_subst_alcohol_003",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
       },
       {
         "variableName": "pex_bm_subst_alcohol_004",
@@ -1172,7 +1179,7 @@
         "variableName": "pex_bm_subst_alcohol_005",
         "isAbout": "items/pex_bm_subst_alcohol_005",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v02_arm_1pex_bm_assistv1_pre_i_use_002 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_002 == '1' OR v02_arm_1pex_bm_assistv2_end_i_use_002 == '1' OR v02_arm_1pex_bm_assistv1_during_i_use_002 == '1'"
       },
       {
         "variableName": "pex_bm_subst_alcohol_006",
@@ -1220,7 +1227,7 @@
         "variableName": "pex_bm_subst_stimulants_001",
         "isAbout": "items/pex_bm_subst_stimulants_001",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
       },
       {
         "variableName": "pex_bm_subst_stimulants_002",
@@ -1280,7 +1287,7 @@
         "variableName": "pex_bm_subst_stimulants_003",
         "isAbout": "items/pex_bm_subst_stimulants_003",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
       },
       {
         "variableName": "pex_bm_subst_stimulants_004",
@@ -1340,7 +1347,7 @@
         "variableName": "pex_bm_subst_stimulants_005",
         "isAbout": "items/pex_bm_subst_stimulants_005",
         "valueRequired": false,
-        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1' OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1' OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
+        "isVis": "v01_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_011 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_012 == '1'  OR v01_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v02_arm_1pex_bm_assistv1_pre_i_use_013 == '1'  OR v01_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v01_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv2_end_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_011 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_012 == '1'   OR v02_arm_1pex_bm_assistv1_during_i_use_013 == '1'"
       },
       {
         "variableName": "pex_bm_subst_stimulants_006",

@@ -1,0 +1,1098 @@
+{
+  "@context": "https://raw.githubusercontent.com/ReproNim/reproschema/main/releases/1.0.0/reproschema",
+  "category": "reproschema:Activity",
+  "id": "BioSpecimen_Tooth_Collection_Tracking_Form_schema",
+  "prefLabel": {
+    "en": "BioSpecimen - Tooth Collection - Tracking Form"
+  },
+  "description": {
+    "en": "Questions related to BioSpecimen - Tooth Collection - Tracking Form"
+  },
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "ui": {
+    "order": [
+      "items/bio_ch_tooth_collection_Date_taken",
+      "items/bio_ch_tooth_collection_Candidate_Age",
+      "items/bio_ch_tooth_collection_Window_Difference",
+      "items/bio_ch_tooth_collection_gestational_age",
+      "items/bio_ch_tooth_collection_adjusted_age",
+      "items/bio_ch_tooth_collection_Examiner",
+      "items/bio_ch_tooth_collection_timestamp_start",
+      "items/bio_ch_tooth_collection_timestamp_stop",
+      "items/bio_ch_tooth_collection_Duration",
+      "items/bio_ch_tooth_collection_lang",
+      "items/bio_ch_tooth_collection_form_requirement_check",
+      "items/bio_ch_tooth_collection_examiner_A",
+      "items/bio_ch_tooth_collection_date_tooth_received_A",
+      "items/bio_ch_tooth_collection_date_tooth_shed_A",
+      "items/bio_ch_tooth_collection_scannable_code_A",
+      "items/bio_ch_tooth_collection_tooth_condition_A",
+      "items/bio_ch_tooth_collection_how_tooth_shed_A",
+      "items/bio_ch_tooth_collection_cavity_A",
+      "items/bio_ch_tooth_collection_examiner_B",
+      "items/bio_ch_tooth_collection_date_tooth_received_B",
+      "items/bio_ch_tooth_collection_date_tooth_shed_B",
+      "items/bio_ch_tooth_collection_scannable_code_B",
+      "items/bio_ch_tooth_collection_tooth_condition_B",
+      "items/bio_ch_tooth_collection_how_tooth_shed_B",
+      "items/bio_ch_tooth_collection_cavity_B",
+      "items/bio_ch_tooth_collection_examiner_C",
+      "items/bio_ch_tooth_collection_date_tooth_received_C",
+      "items/bio_ch_tooth_collection_date_tooth_shed_C",
+      "items/bio_ch_tooth_collection_scannable_code_C",
+      "items/bio_ch_tooth_collection_tooth_condition_C",
+      "items/bio_ch_tooth_collection_how_tooth_shed_C",
+      "items/bio_ch_tooth_collection_cavity_C",
+      "items/bio_ch_tooth_collection_examiner_D",
+      "items/bio_ch_tooth_collection_date_tooth_received_D",
+      "items/bio_ch_tooth_collection_date_tooth_shed_D",
+      "items/bio_ch_tooth_collection_scannable_code_D",
+      "items/bio_ch_tooth_collection_tooth_condition_D",
+      "items/bio_ch_tooth_collection_how_tooth_shed_D",
+      "items/bio_ch_tooth_collection_cavity_D",
+      "items/bio_ch_tooth_collection_examiner_E",
+      "items/bio_ch_tooth_collection_date_tooth_received_E",
+      "items/bio_ch_tooth_collection_date_tooth_shed_E",
+      "items/bio_ch_tooth_collection_scannable_code_E",
+      "items/bio_ch_tooth_collection_tooth_condition_E",
+      "items/bio_ch_tooth_collection_how_tooth_shed_E",
+      "items/bio_ch_tooth_collection_cavity_E",
+      "items/bio_ch_tooth_collection_examiner_F",
+      "items/bio_ch_tooth_collection_date_tooth_received_F",
+      "items/bio_ch_tooth_collection_date_tooth_shed_F",
+      "items/bio_ch_tooth_collection_scannable_code_F",
+      "items/bio_ch_tooth_collection_tooth_condition_F",
+      "items/bio_ch_tooth_collection_how_tooth_shed_F",
+      "items/bio_ch_tooth_collection_cavity_F",
+      "items/bio_ch_tooth_collection_examiner_G",
+      "items/bio_ch_tooth_collection_date_tooth_received_G",
+      "items/bio_ch_tooth_collection_date_tooth_shed_G",
+      "items/bio_ch_tooth_collection_scannable_code_G",
+      "items/bio_ch_tooth_collection_tooth_condition_G",
+      "items/bio_ch_tooth_collection_how_tooth_shed_G",
+      "items/bio_ch_tooth_collection_cavity_G",
+      "items/bio_ch_tooth_collection_examiner_H",
+      "items/bio_ch_tooth_collection_date_tooth_received_H",
+      "items/bio_ch_tooth_collection_date_tooth_shed_H",
+      "items/bio_ch_tooth_collection_scannable_code_H",
+      "items/bio_ch_tooth_collection_tooth_condition_H",
+      "items/bio_ch_tooth_collection_how_tooth_shed_H",
+      "items/bio_ch_tooth_collection_cavity_H",
+      "items/bio_ch_tooth_collection_examiner_I",
+      "items/bio_ch_tooth_collection_date_tooth_received_I",
+      "items/bio_ch_tooth_collection_date_tooth_shed_I",
+      "items/bio_ch_tooth_collection_scannable_code_I",
+      "items/bio_ch_tooth_collection_tooth_condition_I",
+      "items/bio_ch_tooth_collection_how_tooth_shed_I",
+      "items/bio_ch_tooth_collection_cavity_I",
+      "items/bio_ch_tooth_collection_examiner_J",
+      "items/bio_ch_tooth_collection_date_tooth_received_J",
+      "items/bio_ch_tooth_collection_date_tooth_shed_J",
+      "items/bio_ch_tooth_collection_scannable_code_J",
+      "items/bio_ch_tooth_collection_tooth_condition_J",
+      "items/bio_ch_tooth_collection_how_tooth_shed_J",
+      "items/bio_ch_tooth_collection_cavity_J",
+      "items/bio_ch_tooth_collection_examiner_K",
+      "items/bio_ch_tooth_collection_date_tooth_received_K",
+      "items/bio_ch_tooth_collection_date_tooth_shed_K",
+      "items/bio_ch_tooth_collection_scannable_code_K",
+      "items/bio_ch_tooth_collection_tooth_condition_K",
+      "items/bio_ch_tooth_collection_how_tooth_shed_K",
+      "items/bio_ch_tooth_collection_cavity_K",
+      "items/bio_ch_tooth_collection_examiner_L",
+      "items/bio_ch_tooth_collection_date_tooth_received_L",
+      "items/bio_ch_tooth_collection_date_tooth_shed_L",
+      "items/bio_ch_tooth_collection_scannable_code_L",
+      "items/bio_ch_tooth_collection_tooth_condition_L",
+      "items/bio_ch_tooth_collection_how_tooth_shed_L",
+      "items/bio_ch_tooth_collection_cavity_L",
+      "items/bio_ch_tooth_collection_examiner_M",
+      "items/bio_ch_tooth_collection_date_tooth_received_M",
+      "items/bio_ch_tooth_collection_date_tooth_shed_M",
+      "items/bio_ch_tooth_collection_scannable_code_M",
+      "items/bio_ch_tooth_collection_tooth_condition_M",
+      "items/bio_ch_tooth_collection_how_tooth_shed_M",
+      "items/bio_ch_tooth_collection_cavity_M",
+      "items/bio_ch_tooth_collection_examiner_N",
+      "items/bio_ch_tooth_collection_date_tooth_received_N",
+      "items/bio_ch_tooth_collection_date_tooth_shed_N",
+      "items/bio_ch_tooth_collection_scannable_code_N",
+      "items/bio_ch_tooth_collection_tooth_condition_N",
+      "items/bio_ch_tooth_collection_how_tooth_shed_N",
+      "items/bio_ch_tooth_collection_cavity_N",
+      "items/bio_ch_tooth_collection_examiner_O",
+      "items/bio_ch_tooth_collection_date_tooth_received_O",
+      "items/bio_ch_tooth_collection_date_tooth_shed_O",
+      "items/bio_ch_tooth_collection_scannable_code_O",
+      "items/bio_ch_tooth_collection_tooth_condition_O",
+      "items/bio_ch_tooth_collection_how_tooth_shed_O",
+      "items/bio_ch_tooth_collection_cavity_O",
+      "items/bio_ch_tooth_collection_examiner_P",
+      "items/bio_ch_tooth_collection_date_tooth_received_P",
+      "items/bio_ch_tooth_collection_date_tooth_shed_P",
+      "items/bio_ch_tooth_collection_scannable_code_P",
+      "items/bio_ch_tooth_collection_tooth_condition_P",
+      "items/bio_ch_tooth_collection_how_tooth_shed_P",
+      "items/bio_ch_tooth_collection_cavity_P",
+      "items/bio_ch_tooth_collection_examiner_Q",
+      "items/bio_ch_tooth_collection_date_tooth_received_Q",
+      "items/bio_ch_tooth_collection_date_tooth_shed_Q",
+      "items/bio_ch_tooth_collection_scannable_code_Q",
+      "items/bio_ch_tooth_collection_tooth_condition_Q",
+      "items/bio_ch_tooth_collection_how_tooth_shed_Q",
+      "items/bio_ch_tooth_collection_cavity_Q",
+      "items/bio_ch_tooth_collection_examiner_R",
+      "items/bio_ch_tooth_collection_date_tooth_received_R",
+      "items/bio_ch_tooth_collection_date_tooth_shed_R",
+      "items/bio_ch_tooth_collection_scannable_code_R",
+      "items/bio_ch_tooth_collection_tooth_condition_R",
+      "items/bio_ch_tooth_collection_how_tooth_shed_R",
+      "items/bio_ch_tooth_collection_cavity_R",
+      "items/bio_ch_tooth_collection_examiner_S",
+      "items/bio_ch_tooth_collection_date_tooth_received_S",
+      "items/bio_ch_tooth_collection_date_tooth_shed_S",
+      "items/bio_ch_tooth_collection_scannable_code_S",
+      "items/bio_ch_tooth_collection_tooth_condition_S",
+      "items/bio_ch_tooth_collection_how_tooth_shed_S",
+      "items/bio_ch_tooth_collection_cavity_S",
+      "items/bio_ch_tooth_collection_examiner_T",
+      "items/bio_ch_tooth_collection_date_tooth_received_T",
+      "items/bio_ch_tooth_collection_date_tooth_shed_T",
+      "items/bio_ch_tooth_collection_scannable_code_T",
+      "items/bio_ch_tooth_collection_tooth_condition_T",
+      "items/bio_ch_tooth_collection_how_tooth_shed_T",
+      "items/bio_ch_tooth_collection_cavity_T",
+      "items/bio_ch_tooth_collection_Validity",
+      "items/bio_ch_tooth_collection_Administration",
+      "items/bio_ch_tooth_collection_Informant"
+    ],
+    "addProperties": [
+      {
+        "variableName": "bio_ch_tooth_collection_Date_taken",
+        "isAbout": "items/bio_ch_tooth_collection_Date_taken",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Candidate_Age",
+        "isAbout": "items/bio_ch_tooth_collection_Candidate_Age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Window_Difference",
+        "isAbout": "items/bio_ch_tooth_collection_Window_Difference",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_gestational_age",
+        "isAbout": "items/bio_ch_tooth_collection_gestational_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_adjusted_age",
+        "isAbout": "items/bio_ch_tooth_collection_adjusted_age",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Examiner",
+        "isAbout": "items/bio_ch_tooth_collection_Examiner",
+        "valueRequired": true,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_timestamp_start",
+        "isAbout": "items/bio_ch_tooth_collection_timestamp_start",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_timestamp_stop",
+        "isAbout": "items/bio_ch_tooth_collection_timestamp_stop",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Duration",
+        "isAbout": "items/bio_ch_tooth_collection_Duration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_lang",
+        "isAbout": "items/bio_ch_tooth_collection_lang",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_form_requirement_check",
+        "isAbout": "items/bio_ch_tooth_collection_form_requirement_check",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_A",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_A",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_A",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_A",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_A",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_A",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_A",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_A",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_B",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_B",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_B",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_B",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_B",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_B",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_B",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_B",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_C",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_C",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_C",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_C",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_C",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_C",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_C",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_C",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_D",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_D",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_D",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_D",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_D",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_D",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_D",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_D",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_E",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_E",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_E",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_E",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_E",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_E",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_E",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_E",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_F",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_F",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_F",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_F",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_F",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_F",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_F",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_F",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_G",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_G",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_G",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_G",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_G",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_G",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_G",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_G",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_H",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_H",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_H",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_H",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_H",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_H",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_H",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_H",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_I",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_I",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_I",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_I",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_I",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_I",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_I",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_I",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_J",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_J",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_J",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_J",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_J",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_J",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_J",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_J",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_K",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_K",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_K",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_K",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_K",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_K",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_K",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_K",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_L",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_L",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_L",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_L",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_L",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_L",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_L",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_L",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_M",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_M",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_M",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_M",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_M",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_M",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_M",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_M",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_N",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_N",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_N",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_N",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_N",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_N",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_N",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_N",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_O",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_O",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_O",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_O",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_O",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_O",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_O",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_O",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_P",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_P",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_P",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_P",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_P",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_P",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_P",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_P",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_Q",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_Q",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_Q",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_Q",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_Q",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_Q",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_Q",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_Q",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_R",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_R",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_R",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_R",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_R",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_R",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_R",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_R",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_S",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_S",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_S",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_S",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_S",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_S",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_S",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_S",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_examiner_T",
+        "isAbout": "items/bio_ch_tooth_collection_examiner_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_received_T",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_received_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_date_tooth_shed_T",
+        "isAbout": "items/bio_ch_tooth_collection_date_tooth_shed_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_scannable_code_T",
+        "isAbout": "items/bio_ch_tooth_collection_scannable_code_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_tooth_condition_T",
+        "isAbout": "items/bio_ch_tooth_collection_tooth_condition_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_how_tooth_shed_T",
+        "isAbout": "items/bio_ch_tooth_collection_how_tooth_shed_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_cavity_T",
+        "isAbout": "items/bio_ch_tooth_collection_cavity_T",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Validity",
+        "isAbout": "items/bio_ch_tooth_collection_Validity",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Administration",
+        "isAbout": "items/bio_ch_tooth_collection_Administration",
+        "valueRequired": false,
+        "isVis": true
+      },
+      {
+        "variableName": "bio_ch_tooth_collection_Informant",
+        "isAbout": "items/bio_ch_tooth_collection_Informant",
+        "valueRequired": false,
+        "isVis": true
+      }
+    ],
+    "shuffle": false
+  }
+}
